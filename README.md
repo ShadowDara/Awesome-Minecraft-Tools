@@ -83,6 +83,7 @@ Default Template
 |              [minecraft.tools](https://minecraft.tools)               | tools for commands, world generation, crafting recipes, and tellraw commands |
 |          [minecraftjson.com](https://www.minecraftjson.com)           |                  tellraw and title generator for minecraft                   |
 |                [mcstacker.net](https://mcstacker.net)                 |                       command generator for minecraft                        |
+|                [mctoolbox.net](https://mctoolbox.net)                 |          command generators for java and bedrock, tested on real servers           |
 | [Tellraw Converter](https://generator-gamma-black.vercel.app/tellraw) |             Convert the old Tellraw JSON syntax to tellraw SNBT              |
 |                                                                       |                                                                              |
 
@@ -112,6 +113,7 @@ Default Template
 | [minecraftskins.com](https://www.minecraftskins.com) | a website to browse and create new skins |
 |      [minecraft.tools](https://minecraft.tools)      |               skin stealer               |
 |      [mineskin.pro](https://www.mineskin.pro/)       |               Skin Editor                |
+|  [mctoolbox.net/edit-skin](https://mctoolbox.net/edit-skin)  |             3D Skin Editor             |
 |                                                      |                                          |
 
 ## Wikis
